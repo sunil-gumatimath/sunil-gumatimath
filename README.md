@@ -4,6 +4,7 @@
 
 ## Current Projects
 
+- **[oss-digest](https://github.com/sunil-gumatimath/oss-digest)** - Scheduled, noise-free digests of GitHub releases, PRs, issues, and security advisories.
 - **[web-observer](https://github.com/sunil-gumatimath/web-observer)** - Web change-detection and alerting platform for pages, feeds, and prices.
 - **[ai-personal-finance-tracker](https://github.com/sunil-gumatimath/ai-personal-finance-tracker)** - AI-powered personal finance tracker for budgets, expenses, goals, and insights.
 - **[pdf-rag-app](https://github.com/sunil-gumatimath/pdf-rag-app)** - PDF RAG pipeline powered by Google Gemini, Qdrant, FastAPI, and Inngest.
